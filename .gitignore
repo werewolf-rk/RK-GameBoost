@@ -1,0 +1,11 @@
+# Local build and test artifacts
+*.exe
+*.dll
+*.pdb
+*.user
+*.suo
+*.obj
+bin/
+obj/
+.vs/
+work/*.png
